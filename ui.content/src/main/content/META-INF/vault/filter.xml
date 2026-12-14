@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/siddemo" mode="merge"/>
+    <filter root="/content/siddemo" mode="merge"/>
+    <filter root="/content/dam/siddemo" mode="merge">
+        <exclude pattern="/content/dam/siddemo(/.*)?"/>
+        <include pattern="/content/dam/siddemo/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/siddemo/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/siddemo" mode="merge"/>
+</workspaceFilter>

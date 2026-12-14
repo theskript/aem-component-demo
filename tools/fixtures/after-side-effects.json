@@ -1,0 +1,30 @@
+{
+  "jcr:primaryType": "cq:PageContent",
+  "jcr:title": "Safety Information Demo",
+  "cq:lastModified": "Tue Oct 06 2026 14:30:02 GMT+0000",
+  "cq:lastModifiedBy": "author-2",
+  "sling:resourceType": "siddemo/components/page",
+  "root": {
+    "jcr:primaryType": "nt:unstructured",
+    "sling:resourceType": "siddemo/components/container",
+    "layout": "responsiveGrid",
+    "title": {
+      "jcr:primaryType": "nt:unstructured",
+      "sling:resourceType": "siddemo/components/title",
+      "jcr:title": "Product overview",
+      "type": "h2"
+    },
+    "safetyinfo": {
+      "jcr:primaryType": "nt:unstructured",
+      "sling:resourceType": "siddemo/components/safetyinfo",
+      "heading": "Important Safety Information",
+      "body": "<p>Do not use this product if you are allergic to any of its ingredients.</p><p>Tell your doctor about all medicines you take.</p>",
+      "approvalCode": "US-DEMO01-0001",
+      "cq:tags": ["demo:safety", "demo:isi"]
+    },
+    "teaser": {
+      "jcr:primaryType": "nt:unstructured",
+      "sling:resourceType": "siddemo/components/teaser"
+    }
+  }
+}

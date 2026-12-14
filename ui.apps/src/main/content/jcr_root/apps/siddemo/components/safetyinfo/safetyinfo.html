@@ -1,0 +1,17 @@
+<sly data-sly-use.model="com.example.siddemo.core.models.SafetyInfoModel"></sly>
+
+<section class="cmp-safetyinfo" aria-label="${model.heading}" data-sly-test="${model.valid}">
+    <h2 class="cmp-safetyinfo__heading">${model.heading}</h2>
+    <div class="cmp-safetyinfo__body">${model.body @ context='html'}</div>
+    <p class="cmp-safetyinfo__meta">
+        Approval code ${model.approvalCode} &middot; Last reviewed ${model.reviewedOn}
+    </p>
+</section>
+
+<div class="cmp-safetyinfo cmp-safetyinfo--blocked" role="alert"
+     data-sly-test="${!model.valid && wcmmode.edit}">
+    <p class="cmp-safetyinfo__blocked-title">This block is hidden from visitors until it is fixed.</p>
+    <ul class="cmp-safetyinfo__blocked-list">
+        <li data-sly-repeat="${model.problemMessages}">${item}</li>
+    </ul>
+</div>

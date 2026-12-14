@@ -1,0 +1,32 @@
+.cmp-safetyinfo {
+    border-left: 4px solid #1a4f8a;
+    background: #f3f6fa;
+    padding: 1rem 1.25rem;
+    margin: 1rem 0;
+}
+
+.cmp-safetyinfo__heading {
+    margin: 0 0 0.5rem;
+    font-size: 1.25rem;
+}
+
+.cmp-safetyinfo__meta {
+    margin: 0.75rem 0 0;
+    font-size: 0.875rem;
+    color: #4a4a4a;
+}
+
+.cmp-safetyinfo--blocked {
+    border-left-color: #b3261e;
+    background: #fdf0ef;
+}
+
+.cmp-safetyinfo__blocked-title {
+    margin: 0 0 0.5rem;
+    font-weight: 700;
+}
+
+.cmp-safetyinfo__blocked-list {
+    margin: 0;
+    padding-left: 1.25rem;
+}
